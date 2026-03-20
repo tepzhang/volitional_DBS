@@ -1,0 +1,471 @@
+Trial,Errors,avg_rt,Session Number,Session Date,DBS Condition,File Name
+1,0,0.25099003314971924,34,2024-10-16,constant self-training,key_tapping_1729098122.csv
+2,0,0.22208881378173828,34,2024-10-16,constant self-training,key_tapping_1729098122.csv
+3,0,0.15409061908721924,34,2024-10-16,constant self-training,key_tapping_1729098122.csv
+4,0,0.13606677055358887,34,2024-10-16,constant self-training,key_tapping_1729098122.csv
+5,0,0.12703309059143067,34,2024-10-16,constant self-training,key_tapping_1729098122.csv
+6,0,0.22443442874484593,34,2024-10-16,constant self-training,key_tapping_1729098122.csv
+7,0,0.1258552074432373,34,2024-10-16,constant self-training,key_tapping_1729098122.csv
+8,1,0.13600485324859618,34,2024-10-16,constant self-training,key_tapping_1729098122.csv
+9,0,0.12252062559127808,34,2024-10-16,constant self-training,key_tapping_1729098122.csv
+10,0,0.11418058474858601,34,2024-10-16,constant self-training,key_tapping_1729098122.csv
+1,0,0.12488614429127086,35,2024-10-16,constant self-training,key_tapping_1729101659.csv
+2,0,0.12663152482774523,35,2024-10-16,constant self-training,key_tapping_1729101659.csv
+3,2,0.1550719439983368,35,2024-10-16,constant self-training,key_tapping_1729101659.csv
+4,0,0.11085020412098277,35,2024-10-16,constant self-training,key_tapping_1729101659.csv
+5,1,0.12806729836897415,35,2024-10-16,constant self-training,key_tapping_1729101659.csv
+6,2,0.15666145748562282,35,2024-10-16,constant self-training,key_tapping_1729101659.csv
+7,1,0.14095840454101563,35,2024-10-16,constant self-training,key_tapping_1729101659.csv
+8,1,0.16123411059379578,35,2024-10-16,constant self-training,key_tapping_1729101659.csv
+9,0,0.12407070398330688,35,2024-10-16,constant self-training,key_tapping_1729101659.csv
+10,0,0.131849158893932,35,2024-10-16,constant self-training,key_tapping_1729101659.csv
+1,0,0.11856900321112739,36,2024-10-17,constant self-training,key_tapping_1729183543.csv
+2,0,0.12621325254440308,36,2024-10-17,constant self-training,key_tapping_1729183543.csv
+3,1,0.16216903262668186,36,2024-10-17,constant self-training,key_tapping_1729183543.csv
+4,0,0.12920640065119818,36,2024-10-17,constant self-training,key_tapping_1729183543.csv
+5,0,0.12395644187927246,36,2024-10-17,constant self-training,key_tapping_1729183543.csv
+6,1,0.12575752394539969,36,2024-10-17,constant self-training,key_tapping_1729183543.csv
+7,1,0.11397988001505534,36,2024-10-17,constant self-training,key_tapping_1729183543.csv
+8,0,0.13081983725229898,36,2024-10-17,constant self-training,key_tapping_1729183543.csv
+9,1,0.1275076468785604,36,2024-10-17,constant self-training,key_tapping_1729183543.csv
+10,0,0.1361382924593412,36,2024-10-17,constant self-training,key_tapping_1729183543.csv
+1,0,0.12315152088801067,37,2024-10-17,constant self-training,key_tapping_1729185438.csv
+2,0,0.11710390022822789,37,2024-10-17,constant self-training,key_tapping_1729185438.csv
+3,0,0.11136376063028972,37,2024-10-17,constant self-training,key_tapping_1729185438.csv
+4,0,0.12003229214594914,37,2024-10-17,constant self-training,key_tapping_1729185438.csv
+5,0,0.11541454608623798,37,2024-10-17,constant self-training,key_tapping_1729185438.csv
+6,0,0.12091649662364613,37,2024-10-17,constant self-training,key_tapping_1729185438.csv
+7,0,0.1112181544303894,37,2024-10-17,constant self-training,key_tapping_1729185438.csv
+8,1,0.13087393840154013,37,2024-10-17,constant self-training,key_tapping_1729185438.csv
+9,0,0.12496507167816162,37,2024-10-17,constant self-training,key_tapping_1729185438.csv
+10,1,0.13890494240654838,37,2024-10-17,constant self-training,key_tapping_1729185438.csv
+1,0,0.11880970001220703,38,2024-10-18,constant self-training,key_tapping_1729269781.csv
+2,0,0.12418498595555623,38,2024-10-18,constant self-training,key_tapping_1729269781.csv
+3,0,0.12460136413574219,38,2024-10-18,constant self-training,key_tapping_1729269781.csv
+4,1,0.13768443694481483,38,2024-10-18,constant self-training,key_tapping_1729269781.csv
+5,0,0.12842350739699143,38,2024-10-18,constant self-training,key_tapping_1729269781.csv
+6,0,0.12432163102286202,38,2024-10-18,constant self-training,key_tapping_1729269781.csv
+7,0,0.13196083704630535,38,2024-10-18,constant self-training,key_tapping_1729269781.csv
+8,0,0.11602578163146973,38,2024-10-18,constant self-training,key_tapping_1729269781.csv
+9,0,0.13746883471806845,38,2024-10-18,constant self-training,key_tapping_1729269781.csv
+10,0,0.13551025920444065,38,2024-10-18,constant self-training,key_tapping_1729269781.csv
+1,1,0.12784907221794128,39,2024-10-18,constant self-training,key_tapping_1729271330.csv
+2,0,0.1155244509379069,39,2024-10-18,constant self-training,key_tapping_1729271330.csv
+3,0,0.11697068214416503,39,2024-10-18,constant self-training,key_tapping_1729271330.csv
+4,0,0.12175962924957276,39,2024-10-18,constant self-training,key_tapping_1729271330.csv
+5,0,0.11882361769676208,39,2024-10-18,constant self-training,key_tapping_1729271330.csv
+6,0,0.12496791283289592,39,2024-10-18,constant self-training,key_tapping_1729271330.csv
+7,0,0.11926464239756267,39,2024-10-18,constant self-training,key_tapping_1729271330.csv
+8,1,0.12396154403686524,39,2024-10-18,constant self-training,key_tapping_1729271330.csv
+9,0,0.1277966234419081,39,2024-10-18,constant self-training,key_tapping_1729271330.csv
+10,0,0.18100569248199463,39,2024-10-18,constant self-training,key_tapping_1729271330.csv
+1,0,0.11742680723016913,40,2024-10-23,constant self-training,key_tapping_1729702647.csv
+2,0,0.1291349728902181,40,2024-10-23,constant self-training,key_tapping_1729702647.csv
+3,0,0.1207571946657621,40,2024-10-23,constant self-training,key_tapping_1729702647.csv
+4,0,0.1300515578343318,40,2024-10-23,constant self-training,key_tapping_1729702647.csv
+5,0,0.12926297921400803,40,2024-10-23,constant self-training,key_tapping_1729702647.csv
+6,0,0.12076975618089948,40,2024-10-23,constant self-training,key_tapping_1729702647.csv
+7,0,0.1274332801500956,40,2024-10-23,constant self-training,key_tapping_1729702647.csv
+8,0,0.13000731808798655,40,2024-10-23,constant self-training,key_tapping_1729702647.csv
+9,0,0.1286252737045288,40,2024-10-23,constant self-training,key_tapping_1729702647.csv
+10,0,0.1364452838897705,40,2024-10-23,constant self-training,key_tapping_1729702647.csv
+1,1,0.12265734672546387,41,2024-10-23,constant self-training,key_tapping_1729704230.csv
+2,0,0.114470640818278,41,2024-10-23,constant self-training,key_tapping_1729704230.csv
+3,1,0.11353413263956706,41,2024-10-23,constant self-training,key_tapping_1729704230.csv
+4,0,0.12904710769653321,41,2024-10-23,constant self-training,key_tapping_1729704230.csv
+5,0,0.12275572256608443,41,2024-10-23,constant self-training,key_tapping_1729704230.csv
+6,0,0.13498320579528808,41,2024-10-23,constant self-training,key_tapping_1729704230.csv
+7,0,0.12448412721807306,41,2024-10-23,constant self-training,key_tapping_1729704230.csv
+8,0,0.14545353976162997,41,2024-10-23,constant self-training,key_tapping_1729704230.csv
+9,0,0.13098157535899768,41,2024-10-23,constant self-training,key_tapping_1729704230.csv
+10,0,0.13997205820950595,41,2024-10-23,constant self-training,key_tapping_1729704230.csv
+1,0,0.12616489483759954,42,2024-10-24,constant self-training,key_tapping_1729788747.csv
+2,0,0.13082302700389514,42,2024-10-24,constant self-training,key_tapping_1729788747.csv
+3,0,0.12543795658991888,42,2024-10-24,constant self-training,key_tapping_1729788747.csv
+4,0,0.131813721223311,42,2024-10-24,constant self-training,key_tapping_1729788747.csv
+5,1,0.13811629468744452,42,2024-10-24,constant self-training,key_tapping_1729788747.csv
+6,0,0.12845307130080003,42,2024-10-24,constant self-training,key_tapping_1729788747.csv
+7,0,0.13005476338522776,42,2024-10-24,constant self-training,key_tapping_1729788747.csv
+8,0,0.13159931623018706,42,2024-10-24,constant self-training,key_tapping_1729788747.csv
+9,0,0.13666458129882814,42,2024-10-24,constant self-training,key_tapping_1729788747.csv
+10,2,0.1542476018269857,42,2024-10-24,constant self-training,key_tapping_1729788747.csv
+1,1,0.1169833703474565,43,2024-10-24,constant self-training,key_tapping_1729790456.csv
+2,0,0.12250028053919475,43,2024-10-24,constant self-training,key_tapping_1729790456.csv
+3,0,0.12452772947458121,43,2024-10-24,constant self-training,key_tapping_1729790456.csv
+4,0,0.12333846092224121,43,2024-10-24,constant self-training,key_tapping_1729790456.csv
+5,0,0.13657097021738687,43,2024-10-24,constant self-training,key_tapping_1729790456.csv
+6,0,0.12307997850271371,43,2024-10-24,constant self-training,key_tapping_1729790456.csv
+7,0,0.13632871887900613,43,2024-10-24,constant self-training,key_tapping_1729790456.csv
+8,1,0.13905486193570224,43,2024-10-24,constant self-training,key_tapping_1729790456.csv
+9,0,0.1330132667834942,43,2024-10-24,constant self-training,key_tapping_1729790456.csv
+10,0,0.20116114616394043,43,2024-10-24,constant self-training,key_tapping_1729790456.csv
+1,0,0.12413386865095659,44,2024-10-25,constant self-training,key_tapping_1729874797.csv
+2,0,0.121680194681341,44,2024-10-25,constant self-training,key_tapping_1729874797.csv
+3,0,0.11909979581832886,44,2024-10-25,constant self-training,key_tapping_1729874797.csv
+4,0,0.1207444301018348,44,2024-10-25,constant self-training,key_tapping_1729874797.csv
+5,0,0.12773836576021635,44,2024-10-25,constant self-training,key_tapping_1729874797.csv
+6,0,0.1554866203894982,44,2024-10-25,constant self-training,key_tapping_1729874797.csv
+7,0,0.13727259635925293,44,2024-10-25,constant self-training,key_tapping_1729874797.csv
+8,0,0.12778912650214302,44,2024-10-25,constant self-training,key_tapping_1729874797.csv
+9,0,0.15090240131724963,44,2024-10-25,constant self-training,key_tapping_1729874797.csv
+10,1,0.15811954845081677,44,2024-10-25,constant self-training,key_tapping_1729874797.csv
+1,0,0.1144561767578125,45,2024-10-25,constant self-training,key_tapping_1729876407.csv
+2,0,0.12413958708445232,45,2024-10-25,constant self-training,key_tapping_1729876407.csv
+3,0,0.12000492902902457,45,2024-10-25,constant self-training,key_tapping_1729876407.csv
+4,0,0.1209399883563702,45,2024-10-25,constant self-training,key_tapping_1729876407.csv
+5,0,0.12228125792283279,45,2024-10-25,constant self-training,key_tapping_1729876407.csv
+6,0,0.13147957508380598,45,2024-10-25,constant self-training,key_tapping_1729876407.csv
+7,0,0.12989819049835205,45,2024-10-25,constant self-training,key_tapping_1729876407.csv
+8,0,0.12063005992344447,45,2024-10-25,constant self-training,key_tapping_1729876407.csv
+9,0,0.12497196878705706,45,2024-10-25,constant self-training,key_tapping_1729876407.csv
+10,0,0.12498535712560017,45,2024-10-25,constant self-training,key_tapping_1729876407.csv
+1,1,0.12987120527970164,46,2024-10-28,constant self-training,key_tapping_1730134064.csv
+2,0,0.12411351998647054,46,2024-10-28,constant self-training,key_tapping_1730134064.csv
+3,2,0.16361100333077566,46,2024-10-28,constant self-training,key_tapping_1730134064.csv
+4,0,0.12843674879807693,46,2024-10-28,constant self-training,key_tapping_1730134064.csv
+5,1,0.14225095968980056,46,2024-10-28,constant self-training,key_tapping_1730134064.csv
+6,0,0.1307378365443303,46,2024-10-28,constant self-training,key_tapping_1730134064.csv
+7,0,0.12857445648738317,46,2024-10-28,constant self-training,key_tapping_1730134064.csv
+8,0,0.31223418977525497,46,2024-10-28,constant self-training,key_tapping_1730134064.csv
+9,0,0.30999188952975804,46,2024-10-28,constant self-training,key_tapping_1730134064.csv
+10,0,0.33442841635810006,46,2024-10-28,constant self-training,key_tapping_1730134064.csv
+1,1,0.15356200391596014,47,2024-10-28,constant self-training,key_tapping_1730135635.csv
+2,0,0.1179234266281128,47,2024-10-28,constant self-training,key_tapping_1730135635.csv
+3,0,0.13227515750461155,47,2024-10-28,constant self-training,key_tapping_1730135635.csv
+4,0,0.12468490233788124,47,2024-10-28,constant self-training,key_tapping_1730135635.csv
+5,0,0.12295765876770019,47,2024-10-28,constant self-training,key_tapping_1730135635.csv
+6,0,0.13352779908613724,47,2024-10-28,constant self-training,key_tapping_1730135635.csv
+7,0,0.12328165769577026,47,2024-10-28,constant self-training,key_tapping_1730135635.csv
+8,1,0.1362447738647461,47,2024-10-28,constant self-training,key_tapping_1730135635.csv
+9,0,0.12145965439932686,47,2024-10-28,constant self-training,key_tapping_1730135635.csv
+10,0,0.12305325728196365,47,2024-10-28,constant self-training,key_tapping_1730135635.csv
+1,2,0.15096688270568848,1,2024-10-29,constant,extended/key_tapping_1730236303_constant.csv
+2,0,0.11892311573028565,1,2024-10-29,constant,extended/key_tapping_1730236303_constant.csv
+3,1,0.139049616726962,1,2024-10-29,constant,extended/key_tapping_1730236303_constant.csv
+4,0,0.2929504258292062,1,2024-10-29,constant,extended/key_tapping_1730236303_constant.csv
+5,1,0.1370100498199463,1,2024-10-29,constant,extended/key_tapping_1730236303_constant.csv
+6,0,0.12552692673423074,1,2024-10-29,constant,extended/key_tapping_1730236303_constant.csv
+7,0,0.1225365400314331,1,2024-10-29,constant,extended/key_tapping_1730236303_constant.csv
+8,1,0.1341703732808431,1,2024-10-29,constant,extended/key_tapping_1730236303_constant.csv
+9,2,0.15186221599578859,1,2024-10-29,constant,extended/key_tapping_1730236303_constant.csv
+10,1,0.3093531131744385,1,2024-10-29,constant,extended/key_tapping_1730236303_constant.csv
+1,2,0.1590547928443322,2,2024-10-29,increase,extended/key_tapping_1730237286_increase.csv
+2,0,0.13268776373429733,2,2024-10-29,increase,extended/key_tapping_1730237286_increase.csv
+3,1,0.12403446833292643,2,2024-10-29,increase,extended/key_tapping_1730237286_increase.csv
+4,0,0.13185761191628195,2,2024-10-29,increase,extended/key_tapping_1730237286_increase.csv
+5,0,0.12618070382338303,2,2024-10-29,increase,extended/key_tapping_1730237286_increase.csv
+6,0,0.151408322652181,2,2024-10-29,increase,extended/key_tapping_1730237286_increase.csv
+7,0,0.12935777008533478,2,2024-10-29,increase,extended/key_tapping_1730237286_increase.csv
+8,0,0.12924269267490932,2,2024-10-29,increase,extended/key_tapping_1730237286_increase.csv
+9,0,0.13495349884033203,2,2024-10-29,increase,extended/key_tapping_1730237286_increase.csv
+10,0,0.15182902596213602,2,2024-10-29,increase,extended/key_tapping_1730237286_increase.csv
+1,1,0.12379915897662823,3,2024-10-29,decrease,extended/key_tapping_1730237385_decrease.csv
+2,2,0.1400321080134465,3,2024-10-29,decrease,extended/key_tapping_1730237385_decrease.csv
+3,0,0.12332234779993693,3,2024-10-29,decrease,extended/key_tapping_1730237385_decrease.csv
+4,0,0.12847473071171686,3,2024-10-29,decrease,extended/key_tapping_1730237385_decrease.csv
+5,0,0.1507420880453927,3,2024-10-29,decrease,extended/key_tapping_1730237385_decrease.csv
+6,0,0.13863110542297363,3,2024-10-29,decrease,extended/key_tapping_1730237385_decrease.csv
+7,0,0.1556684970855713,3,2024-10-29,decrease,extended/key_tapping_1730237385_decrease.csv
+8,0,0.14800467491149902,3,2024-10-29,decrease,extended/key_tapping_1730237385_decrease.csv
+9,1,0.2940354824066162,3,2024-10-29,decrease,extended/key_tapping_1730237385_decrease.csv
+10,0,0.12694109403170073,3,2024-10-29,decrease,extended/key_tapping_1730237385_decrease.csv
+1,0,0.11866470177968343,4,2024-10-29,decrease,extended/key_tapping_1730237585_decrease.csv
+2,0,0.11492747068405151,4,2024-10-29,decrease,extended/key_tapping_1730237585_decrease.csv
+3,1,0.12617089748382568,4,2024-10-29,decrease,extended/key_tapping_1730237585_decrease.csv
+4,1,0.1276569366455078,4,2024-10-29,decrease,extended/key_tapping_1730237585_decrease.csv
+5,2,0.14769832293192545,4,2024-10-29,decrease,extended/key_tapping_1730237585_decrease.csv
+6,0,0.13475051793185147,4,2024-10-29,decrease,extended/key_tapping_1730237585_decrease.csv
+7,1,0.12462260325749715,4,2024-10-29,decrease,extended/key_tapping_1730237585_decrease.csv
+8,0,0.11473017472487229,4,2024-10-29,decrease,extended/key_tapping_1730237585_decrease.csv
+9,0,0.11911698182423909,4,2024-10-29,decrease,extended/key_tapping_1730237585_decrease.csv
+10,0,0.11919254916054862,4,2024-10-29,decrease,extended/key_tapping_1730237585_decrease.csv
+1,1,0.14515597170049493,5,2024-10-29,increase,extended/key_tapping_1730239016_increase.csv
+2,0,0.1168863574663798,5,2024-10-29,increase,extended/key_tapping_1730239016_increase.csv
+3,0,0.12380796212416428,5,2024-10-29,increase,extended/key_tapping_1730239016_increase.csv
+4,0,0.12327690919240315,5,2024-10-29,increase,extended/key_tapping_1730239016_increase.csv
+5,0,0.13919773968783292,5,2024-10-29,increase,extended/key_tapping_1730239016_increase.csv
+6,2,0.1434047818183899,5,2024-10-29,increase,extended/key_tapping_1730239016_increase.csv
+7,0,0.1400782068570455,5,2024-10-29,increase,extended/key_tapping_1730239016_increase.csv
+8,1,0.144519533429827,5,2024-10-29,increase,extended/key_tapping_1730239016_increase.csv
+9,1,0.13280669125643643,5,2024-10-29,increase,extended/key_tapping_1730239016_increase.csv
+10,0,0.16092950105667114,5,2024-10-29,increase,extended/key_tapping_1730239016_increase.csv
+1,0,0.11599844694137573,6,2024-10-29,constant,extended/key_tapping_1730240301_constant.csv
+2,0,0.12107062339782715,6,2024-10-29,constant,extended/key_tapping_1730240301_constant.csv
+3,0,0.1167447566986084,6,2024-10-29,constant,extended/key_tapping_1730240301_constant.csv
+4,1,0.1308755079905192,6,2024-10-29,constant,extended/key_tapping_1730240301_constant.csv
+5,0,0.1289168119430542,6,2024-10-29,constant,extended/key_tapping_1730240301_constant.csv
+6,0,0.1496431827545166,6,2024-10-29,constant,extended/key_tapping_1730240301_constant.csv
+7,1,0.12575877796519885,6,2024-10-29,constant,extended/key_tapping_1730240301_constant.csv
+8,0,0.11035450299580891,6,2024-10-29,constant,extended/key_tapping_1730240301_constant.csv
+9,0,0.11915034055709839,6,2024-10-29,constant,extended/key_tapping_1730240301_constant.csv
+10,1,0.13747336864471435,6,2024-10-29,constant,extended/key_tapping_1730240301_constant.csv
+1,0,0.12042004721505302,7,2024-12-05,constant,extended/key_tapping_1733421009_constant.csv
+2,0,0.13514246940612792,7,2024-12-05,constant,extended/key_tapping_1733421009_constant.csv
+3,0,0.12499602635701497,7,2024-12-05,constant,extended/key_tapping_1733421009_constant.csv
+4,0,0.12422351042429607,7,2024-12-05,constant,extended/key_tapping_1733421009_constant.csv
+5,0,0.1273254481228915,7,2024-12-05,constant,extended/key_tapping_1733421009_constant.csv
+6,0,0.1299588680267334,7,2024-12-05,constant,extended/key_tapping_1733421009_constant.csv
+7,0,0.12911898439580743,7,2024-12-05,constant,extended/key_tapping_1733421009_constant.csv
+8,0,0.12797391414642334,7,2024-12-05,constant,extended/key_tapping_1733421009_constant.csv
+9,0,0.12496445576349895,7,2024-12-05,constant,extended/key_tapping_1733421009_constant.csv
+10,0,0.13185544447465378,7,2024-12-05,constant,extended/key_tapping_1733421009_constant.csv
+1,0,0.12154746055603027,8,2024-12-05,constant,extended/key_tapping_1733421652_constant.csv
+2,0,0.12387065887451172,8,2024-12-05,constant,extended/key_tapping_1733421652_constant.csv
+3,0,0.12407691478729248,8,2024-12-05,constant,extended/key_tapping_1733421652_constant.csv
+4,0,0.12331070899963378,8,2024-12-05,constant,extended/key_tapping_1733421652_constant.csv
+5,0,0.12490460276603699,8,2024-12-05,constant,extended/key_tapping_1733421652_constant.csv
+6,0,0.11498598257700603,8,2024-12-05,constant,extended/key_tapping_1733421652_constant.csv
+7,0,0.11766966183980306,8,2024-12-05,constant,extended/key_tapping_1733421652_constant.csv
+8,0,0.12981667121251425,8,2024-12-05,constant,extended/key_tapping_1733421652_constant.csv
+9,0,0.1283517082532247,8,2024-12-05,constant,extended/key_tapping_1733421652_constant.csv
+10,0,0.12339140971501668,8,2024-12-05,constant,extended/key_tapping_1733421652_constant.csv
+1,0,0.11561293601989746,9,2024-12-05,constant,extended/key_tapping_1733422075_constant.csv
+2,0,0.12539985444810656,9,2024-12-05,constant,extended/key_tapping_1733422075_constant.csv
+3,0,0.12095544338226319,9,2024-12-05,constant,extended/key_tapping_1733422075_constant.csv
+4,0,0.11798989772796631,9,2024-12-05,constant,extended/key_tapping_1733422075_constant.csv
+5,1,0.12885876135392624,9,2024-12-05,constant,extended/key_tapping_1733422075_constant.csv
+6,0,0.12173481782277425,9,2024-12-05,constant,extended/key_tapping_1733422075_constant.csv
+7,0,0.1232219934463501,9,2024-12-05,constant,extended/key_tapping_1733422075_constant.csv
+8,0,0.13537281209772284,9,2024-12-05,constant,extended/key_tapping_1733422075_constant.csv
+9,0,0.1209410031636556,9,2024-12-05,constant,extended/key_tapping_1733422075_constant.csv
+10,0,0.1308829387029012,9,2024-12-05,constant,extended/key_tapping_1733422075_constant.csv
+1,1,0.13315282265345255,10,2024-12-05,increase,extended/key_tapping_1733422297_increase.csv
+2,0,0.12088491519292195,10,2024-12-05,increase,extended/key_tapping_1733422297_increase.csv
+3,0,0.12171705563863118,10,2024-12-05,increase,extended/key_tapping_1733422297_increase.csv
+4,0,0.12666515509287515,10,2024-12-05,increase,extended/key_tapping_1733422297_increase.csv
+5,0,0.1316903034845988,10,2024-12-05,increase,extended/key_tapping_1733422297_increase.csv
+6,0,0.13181553284327188,10,2024-12-05,increase,extended/key_tapping_1733422297_increase.csv
+7,0,0.13817366686734286,10,2024-12-05,increase,extended/key_tapping_1733422297_increase.csv
+8,0,0.1425326665242513,10,2024-12-05,increase,extended/key_tapping_1733422297_increase.csv
+9,0,0.13663824399312338,10,2024-12-05,increase,extended/key_tapping_1733422297_increase.csv
+10,0,0.13584913810094199,10,2024-12-05,increase,extended/key_tapping_1733422297_increase.csv
+1,1,0.13605025079515246,11,2024-12-05,increase,extended/key_tapping_1733422788_increase.csv
+2,0,0.12667155265808105,11,2024-12-05,increase,extended/key_tapping_1733422788_increase.csv
+3,0,0.12422277530034383,11,2024-12-05,increase,extended/key_tapping_1733422788_increase.csv
+4,0,0.12581735849380493,11,2024-12-05,increase,extended/key_tapping_1733422788_increase.csv
+5,0,0.13166056076685587,11,2024-12-05,increase,extended/key_tapping_1733422788_increase.csv
+6,0,0.13641580668362704,11,2024-12-05,increase,extended/key_tapping_1733422788_increase.csv
+7,0,0.1250829497973124,11,2024-12-05,increase,extended/key_tapping_1733422788_increase.csv
+8,0,0.12910988114096902,11,2024-12-05,increase,extended/key_tapping_1733422788_increase.csv
+9,0,0.13468660007823596,11,2024-12-05,increase,extended/key_tapping_1733422788_increase.csv
+10,0,0.14746332168579102,11,2024-12-05,increase,extended/key_tapping_1733422788_increase.csv
+1,0,0.1289196809132894,12,2024-12-05,increase,extended/key_tapping_1733423199_increase.csv
+2,0,0.12357803185780843,12,2024-12-05,increase,extended/key_tapping_1733423199_increase.csv
+3,0,0.12912040948867798,12,2024-12-05,increase,extended/key_tapping_1733423199_increase.csv
+4,0,0.12681029240290323,12,2024-12-05,increase,extended/key_tapping_1733423199_increase.csv
+5,0,0.12424333890279134,12,2024-12-05,increase,extended/key_tapping_1733423199_increase.csv
+6,0,0.13174543778101602,12,2024-12-05,increase,extended/key_tapping_1733423199_increase.csv
+7,0,0.12669006983439127,12,2024-12-05,increase,extended/key_tapping_1733423199_increase.csv
+8,0,0.12835168838500977,12,2024-12-05,increase,extended/key_tapping_1733423199_increase.csv
+9,4,0.15512895584106445,12,2024-12-05,increase,extended/key_tapping_1733423199_increase.csv
+10,0,0.1377046306927999,12,2024-12-05,increase,extended/key_tapping_1733423199_increase.csv
+1,0,0.11806037028630574,13,2024-12-05,decrease,extended/key_tapping_1733423361_decrease.csv
+2,0,0.13746879498163858,13,2024-12-05,decrease,extended/key_tapping_1733423361_decrease.csv
+3,0,0.12662080923716226,13,2024-12-05,decrease,extended/key_tapping_1733423361_decrease.csv
+4,0,0.12167646487553914,13,2024-12-05,decrease,extended/key_tapping_1733423361_decrease.csv
+5,0,0.13164802392323813,13,2024-12-05,decrease,extended/key_tapping_1733423361_decrease.csv
+6,0,0.13327956199645996,13,2024-12-05,decrease,extended/key_tapping_1733423361_decrease.csv
+7,0,0.13173113266626993,13,2024-12-05,decrease,extended/key_tapping_1733423361_decrease.csv
+8,0,0.13513865073521933,13,2024-12-05,decrease,extended/key_tapping_1733423361_decrease.csv
+9,0,0.1358868678410848,13,2024-12-05,decrease,extended/key_tapping_1733423361_decrease.csv
+10,0,0.1370335340499878,13,2024-12-05,decrease,extended/key_tapping_1733423361_decrease.csv
+1,0,0.12061941623687744,14,2024-12-05,decrease,extended/key_tapping_1733423842_decrease.csv
+2,0,0.11614718437194824,14,2024-12-05,decrease,extended/key_tapping_1733423842_decrease.csv
+3,0,0.11514117320378621,14,2024-12-05,decrease,extended/key_tapping_1733423842_decrease.csv
+4,1,0.13690149784088135,14,2024-12-05,decrease,extended/key_tapping_1733423842_decrease.csv
+5,0,0.1372063159942627,14,2024-12-05,decrease,extended/key_tapping_1733423842_decrease.csv
+6,0,0.1216099460919698,14,2024-12-05,decrease,extended/key_tapping_1733423842_decrease.csv
+7,0,0.1284481928898738,14,2024-12-05,decrease,extended/key_tapping_1733423842_decrease.csv
+8,0,0.1291096806526184,14,2024-12-05,decrease,extended/key_tapping_1733423842_decrease.csv
+9,1,0.14189968506495157,14,2024-12-05,decrease,extended/key_tapping_1733423842_decrease.csv
+10,0,0.12837892770767212,14,2024-12-05,decrease,extended/key_tapping_1733423842_decrease.csv
+1,0,0.12166037559509277,15,2024-12-05,decrease,extended/key_tapping_1733424254_decrease.csv
+2,0,0.1344515627080744,15,2024-12-05,decrease,extended/key_tapping_1733424254_decrease.csv
+3,0,0.1261458158493042,15,2024-12-05,decrease,extended/key_tapping_1733424254_decrease.csv
+4,0,0.13644279133189807,15,2024-12-05,decrease,extended/key_tapping_1733424254_decrease.csv
+5,0,0.1586254664829799,15,2024-12-05,decrease,extended/key_tapping_1733424254_decrease.csv
+6,0,0.1271449002352628,15,2024-12-05,decrease,extended/key_tapping_1733424254_decrease.csv
+7,0,0.12584133942921957,15,2024-12-05,decrease,extended/key_tapping_1733424254_decrease.csv
+8,0,0.1323602795600891,15,2024-12-05,decrease,extended/key_tapping_1733424254_decrease.csv
+9,0,0.15275686979293823,15,2024-12-05,decrease,extended/key_tapping_1733424254_decrease.csv
+10,0,0.12990689277648926,15,2024-12-05,decrease,extended/key_tapping_1733424254_decrease.csv
+1,0,0.12963279088338217,16,2024-12-10,constant,extended/key_tapping_1733852957_constant.csv
+2,0,0.1350732445716858,16,2024-12-10,constant,extended/key_tapping_1733852957_constant.csv
+3,0,0.13338502248128256,16,2024-12-10,constant,extended/key_tapping_1733852957_constant.csv
+4,0,0.13596461216608682,16,2024-12-10,constant,extended/key_tapping_1733852957_constant.csv
+5,0,0.134240984916687,16,2024-12-10,constant,extended/key_tapping_1733852957_constant.csv
+6,0,0.134182870388031,16,2024-12-10,constant,extended/key_tapping_1733852957_constant.csv
+7,0,0.13447267358953302,16,2024-12-10,constant,extended/key_tapping_1733852957_constant.csv
+8,0,0.13667718569437662,16,2024-12-10,constant,extended/key_tapping_1733852957_constant.csv
+9,1,0.13485954205195108,16,2024-12-10,constant,extended/key_tapping_1733852957_constant.csv
+10,2,0.16339786847432455,16,2024-12-10,constant,extended/key_tapping_1733852957_constant.csv
+1,0,0.14176680824973367,17,2024-12-10,constant,extended/key_tapping_1733853595_constant.csv
+2,0,0.13093881173567337,17,2024-12-10,constant,extended/key_tapping_1733853595_constant.csv
+3,0,0.11892163753509521,17,2024-12-10,constant,extended/key_tapping_1733853595_constant.csv
+4,4,0.18424328168233237,17,2024-12-10,constant,extended/key_tapping_1733853595_constant.csv
+5,0,0.1282811959584554,17,2024-12-10,constant,extended/key_tapping_1733853595_constant.csv
+6,1,0.14463186264038086,17,2024-12-10,constant,extended/key_tapping_1733853595_constant.csv
+7,0,0.12624660405245694,17,2024-12-10,constant,extended/key_tapping_1733853595_constant.csv
+8,0,0.1245467879555442,17,2024-12-10,constant,extended/key_tapping_1733853595_constant.csv
+9,0,0.12832399209340414,17,2024-12-10,constant,extended/key_tapping_1733853595_constant.csv
+10,0,0.1291271209716797,17,2024-12-10,constant,extended/key_tapping_1733853595_constant.csv
+1,0,0.12380719184875488,18,2024-12-10,constant,extended/key_tapping_1733853999_constant.csv
+2,0,0.12090888023376464,18,2024-12-10,constant,extended/key_tapping_1733853999_constant.csv
+3,0,0.12455424395474521,18,2024-12-10,constant,extended/key_tapping_1733853999_constant.csv
+4,0,0.12330663204193115,18,2024-12-10,constant,extended/key_tapping_1733853999_constant.csv
+5,0,0.12513391971588134,18,2024-12-10,constant,extended/key_tapping_1733853999_constant.csv
+6,0,0.1229327917098999,18,2024-12-10,constant,extended/key_tapping_1733853999_constant.csv
+7,0,0.12286994457244874,18,2024-12-10,constant,extended/key_tapping_1733853999_constant.csv
+8,0,0.12667422824435765,18,2024-12-10,constant,extended/key_tapping_1733853999_constant.csv
+9,0,0.1240238904953003,18,2024-12-10,constant,extended/key_tapping_1733853999_constant.csv
+10,0,0.1298983573913574,18,2024-12-10,constant,extended/key_tapping_1733853999_constant.csv
+1,0,0.1296469767888387,19,2024-12-10,decrease,extended/key_tapping_1733854204_decrease.csv
+2,0,0.13893377780914307,19,2024-12-10,decrease,extended/key_tapping_1733854204_decrease.csv
+3,0,0.1333326498667399,19,2024-12-10,decrease,extended/key_tapping_1733854204_decrease.csv
+4,0,0.12599554061889648,19,2024-12-10,decrease,extended/key_tapping_1733854204_decrease.csv
+5,0,0.13298516273498534,19,2024-12-10,decrease,extended/key_tapping_1733854204_decrease.csv
+6,0,0.13128560781478882,19,2024-12-10,decrease,extended/key_tapping_1733854204_decrease.csv
+7,0,0.15593512058258058,19,2024-12-10,decrease,extended/key_tapping_1733854204_decrease.csv
+8,1,0.141915039582686,19,2024-12-10,decrease,extended/key_tapping_1733854204_decrease.csv
+9,0,0.12573870023091635,19,2024-12-10,decrease,extended/key_tapping_1733854204_decrease.csv
+10,0,0.14750889937082926,19,2024-12-10,decrease,extended/key_tapping_1733854204_decrease.csv
+1,0,0.13203615408677322,20,2024-12-10,decrease,extended/key_tapping_1733854702_decrease.csv
+2,0,0.13192079067230225,20,2024-12-10,decrease,extended/key_tapping_1733854702_decrease.csv
+3,0,0.1292139490445455,20,2024-12-10,decrease,extended/key_tapping_1733854702_decrease.csv
+4,0,0.1319018840789795,20,2024-12-10,decrease,extended/key_tapping_1733854702_decrease.csv
+5,0,0.12493624687194824,20,2024-12-10,decrease,extended/key_tapping_1733854702_decrease.csv
+6,1,0.1373504942113703,20,2024-12-10,decrease,extended/key_tapping_1733854702_decrease.csv
+7,1,0.14374576915394177,20,2024-12-10,decrease,extended/key_tapping_1733854702_decrease.csv
+8,0,0.12920556465784708,20,2024-12-10,decrease,extended/key_tapping_1733854702_decrease.csv
+9,0,0.13161410888036093,20,2024-12-10,decrease,extended/key_tapping_1733854702_decrease.csv
+10,1,0.14905693314292215,20,2024-12-10,decrease,extended/key_tapping_1733854702_decrease.csv
+1,0,0.12799076600508255,21,2024-12-10,decrease,extended/key_tapping_1733855108_decrease.csv
+2,0,0.12789013385772705,21,2024-12-10,decrease,extended/key_tapping_1733855108_decrease.csv
+3,0,0.1364290931008079,21,2024-12-10,decrease,extended/key_tapping_1733855108_decrease.csv
+4,0,0.13396527767181396,21,2024-12-10,decrease,extended/key_tapping_1733855108_decrease.csv
+5,0,0.1331796169281006,21,2024-12-10,decrease,extended/key_tapping_1733855108_decrease.csv
+6,3,0.13565991322199503,21,2024-12-10,decrease,extended/key_tapping_1733855108_decrease.csv
+7,6,0.15895676612854004,21,2024-12-10,decrease,extended/key_tapping_1733855108_decrease.csv
+8,0,0.15003387133280435,21,2024-12-10,decrease,extended/key_tapping_1733855108_decrease.csv
+9,0,0.14758501450220743,21,2024-12-10,decrease,extended/key_tapping_1733855108_decrease.csv
+10,1,0.14659281571706137,21,2024-12-10,decrease,extended/key_tapping_1733855108_decrease.csv
+1,0,0.14080500602722168,22,2024-12-10,increase,extended/key_tapping_1733855299_increase.csv
+2,0,0.14666356643040976,22,2024-12-10,increase,extended/key_tapping_1733855299_increase.csv
+3,0,0.1440200408299764,22,2024-12-10,increase,extended/key_tapping_1733855299_increase.csv
+4,0,0.15165086587270102,22,2024-12-10,increase,extended/key_tapping_1733855299_increase.csv
+5,0,0.14082948366800943,22,2024-12-10,increase,extended/key_tapping_1733855299_increase.csv
+6,0,0.17796721458435058,22,2024-12-10,increase,extended/key_tapping_1733855299_increase.csv
+7,0,0.14516053597132364,22,2024-12-10,increase,extended/key_tapping_1733855299_increase.csv
+8,0,0.14084112644195557,22,2024-12-10,increase,extended/key_tapping_1733855299_increase.csv
+9,1,0.15505367517471313,22,2024-12-10,increase,extended/key_tapping_1733855299_increase.csv
+10,0,0.14842275778452554,22,2024-12-10,increase,extended/key_tapping_1733855299_increase.csv
+1,0,0.13474786281585693,23,2024-12-10,increase,extended/key_tapping_1733855811_increase.csv
+2,0,0.14007925987243652,23,2024-12-10,increase,extended/key_tapping_1733855811_increase.csv
+3,0,0.1399064064025879,23,2024-12-10,increase,extended/key_tapping_1733855811_increase.csv
+4,0,0.1387646198272705,23,2024-12-10,increase,extended/key_tapping_1733855811_increase.csv
+5,5,0.18866656376765326,23,2024-12-10,increase,extended/key_tapping_1733855811_increase.csv
+6,1,0.12935205300649008,23,2024-12-10,increase,extended/key_tapping_1733855811_increase.csv
+7,0,0.14185066656632858,23,2024-12-10,increase,extended/key_tapping_1733855811_increase.csv
+8,0,0.13152867555618286,23,2024-12-10,increase,extended/key_tapping_1733855811_increase.csv
+9,1,0.15011086066563925,23,2024-12-10,increase,extended/key_tapping_1733855811_increase.csv
+10,0,0.14618752552912787,23,2024-12-10,increase,extended/key_tapping_1733855811_increase.csv
+1,0,0.13559619585673013,24,2024-12-10,increase,extended/key_tapping_1733856243_increase.csv
+2,0,0.13820606470108032,24,2024-12-10,increase,extended/key_tapping_1733856243_increase.csv
+3,0,0.148383895556132,24,2024-12-10,increase,extended/key_tapping_1733856243_increase.csv
+4,0,0.13742023706436157,24,2024-12-10,increase,extended/key_tapping_1733856243_increase.csv
+5,0,0.15327696005503336,24,2024-12-10,increase,extended/key_tapping_1733856243_increase.csv
+6,1,0.1545549522746693,24,2024-12-10,increase,extended/key_tapping_1733856243_increase.csv
+7,1,0.1475099523862203,24,2024-12-10,increase,extended/key_tapping_1733856243_increase.csv
+8,0,0.1484124263127645,24,2024-12-10,increase,extended/key_tapping_1733856243_increase.csv
+9,1,0.15413488944371542,24,2024-12-10,increase,extended/key_tapping_1733856243_increase.csv
+10,0,0.16640517928383566,24,2024-12-10,increase,extended/key_tapping_1733856243_increase.csv
+1,4,0.14927454789479574,25,2024-12-12,increase,extended/key_tapping_1734025605_increase.csv
+2,0,0.1499921679496765,25,2024-12-12,increase,extended/key_tapping_1734025605_increase.csv
+3,0,0.14425528049468994,25,2024-12-12,increase,extended/key_tapping_1734025605_increase.csv
+4,1,0.1408060590426127,25,2024-12-12,increase,extended/key_tapping_1734025605_increase.csv
+5,1,0.14190797372297806,25,2024-12-12,increase,extended/key_tapping_1734025605_increase.csv
+6,0,0.15106289386749266,25,2024-12-12,increase,extended/key_tapping_1734025605_increase.csv
+7,3,0.18562979168362087,25,2024-12-12,increase,extended/key_tapping_1734025605_increase.csv
+8,2,0.16740532354875046,25,2024-12-12,increase,extended/key_tapping_1734025605_increase.csv
+9,0,0.15497883160909018,25,2024-12-12,increase,extended/key_tapping_1734025605_increase.csv
+10,0,0.15495991706848145,25,2024-12-12,increase,extended/key_tapping_1734025605_increase.csv
+1,0,0.12963253259658813,26,2024-12-12,increase,extended/key_tapping_1734026222_increase.csv
+2,0,0.13244247436523438,26,2024-12-12,increase,extended/key_tapping_1734026222_increase.csv
+3,0,0.13165736198425293,26,2024-12-12,increase,extended/key_tapping_1734026222_increase.csv
+4,0,0.14887436230977377,26,2024-12-12,increase,extended/key_tapping_1734026222_increase.csv
+5,2,0.12234954039255778,26,2024-12-12,increase,extended/key_tapping_1734026222_increase.csv
+6,0,0.12696916406804865,26,2024-12-12,increase,extended/key_tapping_1734026222_increase.csv
+7,1,0.13416248559951782,26,2024-12-12,increase,extended/key_tapping_1734026222_increase.csv
+8,0,0.14449548721313477,26,2024-12-12,increase,extended/key_tapping_1734026222_increase.csv
+9,0,0.14250944058100382,26,2024-12-12,increase,extended/key_tapping_1734026222_increase.csv
+10,0,0.1333834926287333,26,2024-12-12,increase,extended/key_tapping_1734026222_increase.csv
+1,1,0.12583400986411356,27,2024-12-12,increase,extended/key_tapping_1734026624_increase.csv
+2,0,0.1233246127764384,27,2024-12-12,increase,extended/key_tapping_1734026624_increase.csv
+3,0,0.12760279575983682,27,2024-12-12,increase,extended/key_tapping_1734026624_increase.csv
+4,0,0.13177676634355026,27,2024-12-12,increase,extended/key_tapping_1734026624_increase.csv
+5,0,0.13724897124550559,27,2024-12-12,increase,extended/key_tapping_1734026624_increase.csv
+6,0,0.12991926670074463,27,2024-12-12,increase,extended/key_tapping_1734026624_increase.csv
+7,0,0.13290514945983886,27,2024-12-12,increase,extended/key_tapping_1734026624_increase.csv
+8,0,0.13812392408197577,27,2024-12-12,increase,extended/key_tapping_1734026624_increase.csv
+9,0,0.1379603385925293,27,2024-12-12,increase,extended/key_tapping_1734026624_increase.csv
+10,0,0.14313135147094727,27,2024-12-12,increase,extended/key_tapping_1734026624_increase.csv
+1,0,0.1241376002629598,28,2024-12-12,decrease,extended/key_tapping_1734026843_decrease.csv
+2,0,0.13403697013854982,28,2024-12-12,decrease,extended/key_tapping_1734026843_decrease.csv
+3,1,0.16275473074479538,28,2024-12-12,decrease,extended/key_tapping_1734026843_decrease.csv
+4,0,0.13555424863641913,28,2024-12-12,decrease,extended/key_tapping_1734026843_decrease.csv
+5,0,0.12578052282333374,28,2024-12-12,decrease,extended/key_tapping_1734026843_decrease.csv
+6,0,0.1383969783782959,28,2024-12-12,decrease,extended/key_tapping_1734026843_decrease.csv
+7,0,0.1342495083808899,28,2024-12-12,decrease,extended/key_tapping_1734026843_decrease.csv
+8,0,0.13588668902715048,28,2024-12-12,decrease,extended/key_tapping_1734026843_decrease.csv
+9,0,0.12670040130615234,28,2024-12-12,decrease,extended/key_tapping_1734026843_decrease.csv
+10,0,0.13357463749972256,28,2024-12-12,decrease,extended/key_tapping_1734026843_decrease.csv
+1,0,0.16079046509482645,29,2024-12-12,decrease,extended/key_tapping_1734028068_decrease.csv
+2,0,0.12597566843032837,29,2024-12-12,decrease,extended/key_tapping_1734028068_decrease.csv
+3,0,0.1400301239707253,29,2024-12-12,decrease,extended/key_tapping_1734028068_decrease.csv
+4,0,0.12749385833740234,29,2024-12-12,decrease,extended/key_tapping_1734028068_decrease.csv
+5,0,0.1280017614364624,29,2024-12-12,decrease,extended/key_tapping_1734028068_decrease.csv
+6,0,0.14095165729522705,29,2024-12-12,decrease,extended/key_tapping_1734028068_decrease.csv
+7,0,0.1302330493927002,29,2024-12-12,decrease,extended/key_tapping_1734028068_decrease.csv
+8,0,0.15372798659584738,29,2024-12-12,decrease,extended/key_tapping_1734028068_decrease.csv
+9,0,0.13328240315119425,29,2024-12-12,decrease,extended/key_tapping_1734028068_decrease.csv
+10,0,0.14167707616632635,29,2024-12-12,decrease,extended/key_tapping_1734028068_decrease.csv
+1,0,0.1248983343442281,30,2024-12-12,decrease,extended/key_tapping_1734028483_decrease.csv
+2,0,0.12659549713134766,30,2024-12-12,decrease,extended/key_tapping_1734028483_decrease.csv
+3,0,0.13554506831698948,30,2024-12-12,decrease,extended/key_tapping_1734028483_decrease.csv
+4,0,0.12796053886413575,30,2024-12-12,decrease,extended/key_tapping_1734028483_decrease.csv
+5,0,0.13195884227752686,30,2024-12-12,decrease,extended/key_tapping_1734028483_decrease.csv
+6,0,0.13286762237548827,30,2024-12-12,decrease,extended/key_tapping_1734028483_decrease.csv
+7,0,0.1372960090637207,30,2024-12-12,decrease,extended/key_tapping_1734028483_decrease.csv
+8,0,0.13819544965570624,30,2024-12-12,decrease,extended/key_tapping_1734028483_decrease.csv
+9,0,0.13311316967010497,30,2024-12-12,decrease,extended/key_tapping_1734028483_decrease.csv
+10,0,0.15717148780822754,30,2024-12-12,decrease,extended/key_tapping_1734028483_decrease.csv
+1,0,0.1281356414159139,31,2024-12-12,constant,extended/key_tapping_1734028672_constant.csv
+2,0,0.13243230183919272,31,2024-12-12,constant,extended/key_tapping_1734028672_constant.csv
+3,0,0.1359159549077352,31,2024-12-12,constant,extended/key_tapping_1734028672_constant.csv
+4,0,0.1424422264099121,31,2024-12-12,constant,extended/key_tapping_1734028672_constant.csv
+5,0,0.13712780475616454,31,2024-12-12,constant,extended/key_tapping_1734028672_constant.csv
+6,0,0.1450413465499878,31,2024-12-12,constant,extended/key_tapping_1734028672_constant.csv
+7,0,0.14303765296936036,31,2024-12-12,constant,extended/key_tapping_1734028672_constant.csv
+8,0,0.1431535005569458,31,2024-12-12,constant,extended/key_tapping_1734028672_constant.csv
+9,0,0.1510486125946045,31,2024-12-12,constant,extended/key_tapping_1734028672_constant.csv
+10,0,0.14165379603703818,31,2024-12-12,constant,extended/key_tapping_1734028672_constant.csv
+1,0,0.13379289706548056,32,2024-12-12,constant,extended/key_tapping_1734029239_constant.csv
+2,0,0.13589600721995035,32,2024-12-12,constant,extended/key_tapping_1734029239_constant.csv
+3,0,0.1333748698234558,32,2024-12-12,constant,extended/key_tapping_1734029239_constant.csv
+4,0,0.14282360943880948,32,2024-12-12,constant,extended/key_tapping_1734029239_constant.csv
+5,0,0.1325750152269999,32,2024-12-12,constant,extended/key_tapping_1734029239_constant.csv
+6,0,0.13749931255976358,32,2024-12-12,constant,extended/key_tapping_1734029239_constant.csv
+7,0,0.1522519247872489,32,2024-12-12,constant,extended/key_tapping_1734029239_constant.csv
+8,0,0.12905428806940714,32,2024-12-12,constant,extended/key_tapping_1734029239_constant.csv
+9,0,0.13344907760620117,32,2024-12-12,constant,extended/key_tapping_1734029239_constant.csv
+10,0,0.30557137065463597,32,2024-12-12,constant,extended/key_tapping_1734029239_constant.csv
+1,0,0.14394359588623046,33,2024-12-12,constant,extended/key_tapping_1734029650_constant.csv
+2,0,0.13840944766998292,33,2024-12-12,constant,extended/key_tapping_1734029650_constant.csv
+3,0,0.12579327821731567,33,2024-12-12,constant,extended/key_tapping_1734029650_constant.csv
+4,0,0.12668130795160928,33,2024-12-12,constant,extended/key_tapping_1734029650_constant.csv
+5,2,0.18866190314292908,33,2024-12-12,constant,extended/key_tapping_1734029650_constant.csv
+6,0,0.13646910407326437,33,2024-12-12,constant,extended/key_tapping_1734029650_constant.csv
+7,0,0.13329525788625082,33,2024-12-12,constant,extended/key_tapping_1734029650_constant.csv
+8,0,0.13669474919637045,33,2024-12-12,constant,extended/key_tapping_1734029650_constant.csv
+9,0,0.13492057720820108,33,2024-12-12,constant,extended/key_tapping_1734029650_constant.csv
+10,0,0.13734093579378995,33,2024-12-12,constant,extended/key_tapping_1734029650_constant.csv
