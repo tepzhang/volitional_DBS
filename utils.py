@@ -67,3 +67,63 @@ def cohens_d(x, y):
     dof = nx + ny - 2
     pooled_std = np.sqrt(((nx - 1) * np.var(x, ddof=1) + (ny - 1) * np.var(y, ddof=1)) / dof)
     return (np.mean(x) - np.mean(y)) / pooled_std
+
+
+# ---------------------------------------------------------------------------
+# Block-level statistics (trial outcomes averaged within block and condition)
+# ---------------------------------------------------------------------------
+TRIALS_PER_BLOCK = 20  # 20 trials/block (alternating regulate/rest -> ~10 trials per condition)
+
+
+def block_means(df, value, keys=("subj", "session", "dbs"), trials_per_block=TRIALS_PER_BLOCK):
+    """Average a trial-level outcome to block level.
+
+    df: pandas or polars dataframe with one row per trial (columns: keys, condition, trial, value).
+    Returns a pandas dataframe with one row per keys x block x condition.
+    """
+    if hasattr(df, "to_pandas"):
+        df = df.to_pandas()
+    df = df.dropna(subset=[value, "trial"]).copy()
+    df["block"] = (df["trial"].astype(int) - 1) // trials_per_block + 1
+    return df.groupby([*keys, "block", "condition"], as_index=False)[value].mean()
+
+
+def _paired_wide(df_block, value, unit_keys=("session", "block")):
+    wide = df_block.pivot_table(index=list(unit_keys), columns="condition", values=value)
+    if not {"regulate", "rest"} <= set(wide.columns):
+        return wide.iloc[0:0].assign(regulate=[], rest=[])
+    return wide.dropna(subset=["regulate", "rest"])
+
+
+def paired_block_ttest(df_block, value, unit_keys=("session", "block")):
+    """Paired t-test regulate vs rest across blocks. Returns dict or None if < 2 pairs."""
+    from scipy.stats import ttest_rel
+
+    wide = _paired_wide(df_block, value, unit_keys)
+    n = len(wide)
+    if n < 2:
+        return None
+    t, p = ttest_rel(wide["regulate"], wide["rest"])
+    diff = (wide["regulate"] - wide["rest"]).to_numpy()
+    dz = diff.mean() / diff.std(ddof=1) if diff.std(ddof=1) > 0 else float("nan")
+    return dict(t=t, p=p, dz=dz, n=n, df=n - 1)
+
+
+def print_block_paired(df_block, value, subjects=("patient1", "patient2"),
+                       policies=("constant", "increase", "decrease"), unit_keys=("session", "block")):
+    """Print paired t-test (regulate vs rest) on block means per subject (x DBS policy)."""
+    print(f"Block-level paired t-test, regulate vs rest ({value}):")
+    for subj in subjects:
+        print(f"{subj}:")
+        sub = df_block[df_block["subj"] == subj]
+        groups = [(None, sub)] if policies is None else [(d, sub[sub["dbs"] == d]) for d in policies]
+        for label, g in groups:
+            if label is not None:
+                print(f"  DBS: {label}")
+            r = paired_block_ttest(g, value, unit_keys)
+            pad = "  " if label is None else "    "
+            if r is None:
+                print(f"{pad}Not enough paired blocks for t-test")
+            else:
+                print(f"{pad}t({r['df']}) = {r['t']:.3f}, p = {r['p']:.3g}, Cohen's dz = {r['dz']:.3f}, n_blocks = {r['n']}")
+    print()
